@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "publishedAt": "2026-11-24T20:08:27.4849730Z",
-  "notes": "Local development database.",
+  "version": 2,
+  "publishedAt": "2026-11-28T23:11:46.0128925Z",
+  "notes": "Current labeling database.",
   "file": "labeling.sqlite",
-  "bytes": 21147648,
-  "sha256": "957837aaeda1f0b8d798e904ee5aa3e7464e9abd6ea50865058522d1b1829ac9"
+  "bytes": 102047744,
+  "sha256": "181e85c23ec1070a3b3ae815c8f644a0514d8e6db7e3ce11929f4a2be80d3589"
 }
