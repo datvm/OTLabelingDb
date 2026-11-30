@@ -1,12 +1,12 @@
 {
-  "version": 5,
-  "publishedAt": "2026-11-30T18:22:56.951780+00:00",
-  "notes": "Add IsPoetry Noul labels; keep prophecy and proverb Jev topics.",
+  "version": 6,
+  "publishedAt": "2026-11-30T21:52:32.922813+00:00",
+  "notes": "Add PredictiveWeight Score and OracleFunction Choice labels.",
   "file": "labeling.sqlite",
-  "bytes": 65482752,
-  "sha256": "fdeb9714d6384b5843af5834eddd3287f93d1ad807fa0464833ce2e58cb54281",
+  "bytes": 97349632,
+  "sha256": "a072a69cc1e4f58de3bb7ebf3875400fbefde6a81c9faebe7cffe512fbf44bcc",
   "encoding": "gzip",
   "compressedFile": "labeling.sqlite.gz",
-  "compressedBytes": 23677316,
-  "compressedSha256": "75c62473e7658e18696d2812b40d52efe986a508aacea808e994aab858505149"
+  "compressedBytes": 35077753,
+  "compressedSha256": "4e485fe3bb813714e4fa81d4706552e3d1105c76fa95ec0097737d1b8dcc10a9"
 }
