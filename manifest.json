@@ -1,12 +1,12 @@
 {
-  "version": 3,
-  "publishedAt": "2026-11-30T01:43:08.0635239Z",
-  "notes": "Current labeling database.",
+  "version": 5,
+  "publishedAt": "2026-11-30T18:22:56.951780+00:00",
+  "notes": "Add IsPoetry Noul labels; keep prophecy and proverb Jev topics.",
   "file": "labeling.sqlite",
-  "bytes": 102047744,
-  "sha256": "181e85c23ec1070a3b3ae815c8f644a0514d8e6db7e3ce11929f4a2be80d3589",
+  "bytes": 65482752,
+  "sha256": "492d2794daa9c94e018940be440407947ae00c55f2fdaf24da6794cfc63f8e11",
   "encoding": "gzip",
   "compressedFile": "labeling.sqlite.gz",
-  "compressedBytes": 30123305,
-  "compressedSha256": "06996aa115ab7afa526c3a6cdfc9f2442df3b4282b18ffe7e6d73d699973eed7"
+  "compressedBytes": 23677316,
+  "compressedSha256": "75c62473e7658e18696d2812b40d52efe986a508aacea808e994aab858505149"
 }
