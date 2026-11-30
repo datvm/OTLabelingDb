@@ -4,7 +4,7 @@
   "notes": "Add IsPoetry Noul labels; keep prophecy and proverb Jev topics.",
   "file": "labeling.sqlite",
   "bytes": 65482752,
-  "sha256": "492d2794daa9c94e018940be440407947ae00c55f2fdaf24da6794cfc63f8e11",
+  "sha256": "fdeb9714d6384b5843af5834eddd3287f93d1ad807fa0464833ce2e58cb54281",
   "encoding": "gzip",
   "compressedFile": "labeling.sqlite.gz",
   "compressedBytes": 23677316,
