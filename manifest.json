@@ -1,12 +1,12 @@
 {
-  "version": 6,
-  "publishedAt": "2026-11-30T21:52:32.922813+00:00",
-  "notes": "Add PredictiveWeight Score and OracleFunction Choice labels.",
+  "version": 7,
+  "publishedAt": "2026-12-01T00:21:05.029887+00:00",
+  "notes": "Add StatesFuture Noul labels.",
   "file": "labeling.sqlite",
-  "bytes": 97349632,
-  "sha256": "a072a69cc1e4f58de3bb7ebf3875400fbefde6a81c9faebe7cffe512fbf44bcc",
+  "bytes": 100401152,
+  "sha256": "ebcb89f2453c0543d21566feea4b67dcb878d80f4a33e924205c1caf5ea90bf9",
   "encoding": "gzip",
   "compressedFile": "labeling.sqlite.gz",
-  "compressedBytes": 35077753,
-  "compressedSha256": "4e485fe3bb813714e4fa81d4706552e3d1105c76fa95ec0097737d1b8dcc10a9"
+  "compressedBytes": 36380812,
+  "compressedSha256": "70ec56d97504a8bfd815fedf2cb668777616bc0ce6b08f2ae8b827dc11e2f7f8"
 }
